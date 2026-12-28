@@ -272,5 +272,4 @@ backdrop.addEventListener('click',e=>{if(e.target===backdrop)close()});input.add
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();backdrop.hidden?open():close()}if(backdrop.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();selected=(selected+(e.key==='ArrowDown'?1:-1)+filtered.length)%Math.max(1,filtered.length);[...results.children].forEach((x,i)=>x.classList.toggle('selected',i===selected))}if(e.key==='Enter'&&filtered[selected]){e.preventDefault();navigate(filtered[selected])}});
 })();
 </script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "19aaffa23a49427c9044b27c4842cae9"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
